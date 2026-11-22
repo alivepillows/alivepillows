@@ -1,4 +1,4 @@
-<h1 align="center">Hai, aku Izza! 🍒</h1>
+<h1 align="center">Hai, aku Izza! </h1>
 <p align="center"><strong>Mahasiswa Teknologi Informasi di Universitas Brawijaya</strong></p>
 <p align="center"><code>GET /about-me</code> &nbsp;→&nbsp; <code>200 OK</code></p>
 
