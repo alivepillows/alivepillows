@@ -4,7 +4,7 @@
 
 I build REST APIs and full-stack web applications, with a focus on backend development - API design, database modeling, and authentication.
 
-📫 [LinkedIn](https://www.linkedin.com/in/alya-hamidah-56301627a/) · your.email@example.com
+📫 [LinkedIn](https://www.linkedin.com/in/alya-hamidah-56301627a/)
 
 ---
 
