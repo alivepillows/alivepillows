@@ -1,15 +1,30 @@
-<h1 align="center">Hai, aku Izza! </h1>
-<p align="center"><strong>Mahasiswa Teknologi Informasi di Universitas Brawijaya</strong></p>
-<p align="center"><code>GET /about-me</code> &nbsp;→&nbsp; <code>200 OK</code></p>
+# Hello, Iam Izza!
 
-Aku paling betah di backend, terutama waktu ngerancang REST API dan nyambungin aplikasi ke database. Tiap lihat status `200 OK`, rasanya kayak dapet satu poin bonus.
+**Information Technology Student** @ Universitas Brawijaya 
 
-**Yang sering kupakai** &nbsp; `Laravel` · `Node.js` · `React` · `MySQL`
+I build REST APIs and full-stack web applications, with a focus on backend development - API design, database modeling, and authentication.
 
-### Proyek yang pernah aku kerjain
+📫 [LinkedIn](https://www.linkedin.com/in/alya-hamidah-56301627a/) · your.email@example.com
 
-- 🍊 **[KAVI](https://github.com/alivepillows/Web-kavi-fullstack)** · Aplikasi untuk nyatet pengeluaran dan pemasukan mahasiswa, dengan React, Node.js, Prisma, dan MySQL.
-- 💻 **[Toko Laptop API](https://github.com/alivepillows/toko-laptop-api)** · REST API berbasis Laravel untuk mengelola data laptop.
-- 🎮 **[Swaraning Purwa](https://github.com/azzahracpa/swaraning-purwa)** · Proyek tim. Aku ngerjain fitur kelola kuis di halaman admin, termasuk validasi dan pengujiannya.
+---
 
-> 🐛 `fix: benerin dikit` biasanya bagian sebelum buka 12 tab baru.
+### Tech Stack
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+
+### Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **[KAVI](https://github.com/alivepillows/Web-kavi-fullstack)** | Full-stack student finance tracker with JWT authentication, transaction and category management, and dashboard analytics | React, Node.js, Express, Prisma, MySQL |
+| **[Toko Laptop API](https://github.com/alivepillows/toko-laptop-api)** | REST API for laptop inventory management, built for a System Integration Technology practicum; includes automated tests | Laravel, PHP, MySQL |
+| **[kosbagi](https://github.com/AhsanDz/kosbagi)** (team project) | Boarding-house management application — contributed [isi: bagian yang kamu kerjain] | TypeScript |
+| **[Swaraning Purwa](https://github.com/azzahracpa/swaraning-purwa)** (team project) | Built the quiz management feature in the admin panel, including input validation and functional testing | PHP |
+
+---
