@@ -1,4 +1,4 @@
-# Hello, Iam Izza!
+# Hello, I'm Izza!
 
 **Information Technology Student** @ Universitas Brawijaya 
 
