@@ -24,7 +24,7 @@ I build REST APIs and full-stack web applications, with a focus on backend devel
 |---|---|---|
 | **[KAVI](https://github.com/alivepillows/Web-kavi-fullstack)** | Full-stack student finance tracker with JWT authentication, transaction and category management, and dashboard analytics | React, Node.js, Express, Prisma, MySQL |
 | **[Toko Laptop API](https://github.com/alivepillows/toko-laptop-api)** | REST API for laptop inventory management, built for a System Integration Technology practicum; includes automated tests | Laravel, PHP, MySQL |
-| **[kosbagi](https://github.com/AhsanDz/kosbagi)** (team project) |  Boarding-house management application — led the Business & Finance side: business documentation, regulations, dummy data, profit-sharing calculator, and reconciliation | Business analysis, financial modeling |
+| **[kosbagi](https://github.com/AhsanDz/kosbagi)** (team project) |  Boarding-house management application. Led the Business & Finance side: business documentation, regulations, dummy data, profit-sharing calculator, and reconciliation | Business analysis, financial modeling |
 | **[Swaraning Purwa](https://github.com/azzahracpa/swaraning-purwa)** (team project) | Built the quiz management feature in the admin panel, including input validation and functional testing | PHP |
 
 ---
